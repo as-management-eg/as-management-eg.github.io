@@ -1,2 +1,4 @@
-// ضع بيانات مشروع Supabase هنا بعد إنشائه. استخدم anon/publishable key فقط، ولا تضع service_role key مطلقاً.
-window.AS_CONFIG = { SUPABASE_URL: 'YOUR_SUPABASE_PROJECT_URL', SUPABASE_ANON_KEY: 'YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY' };
+window.AS_CONFIG = {
+    SUPABASE_URL: 'https://wurccvctlzabfiwaebht.supabase.co',
+    SUPABASE_ANON_KEY: sb_publishable_Dwlh4NXah70f0ZRGbNuc_g_5mzFbavW
+};
